@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240" role="img" aria-label="知识库栏目插图">
+  <rect width="480" height="240" fill="#f5f3ff"/>
+  <rect x="52" y="48" width="112" height="144" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+  <rect x="184" y="48" width="112" height="144" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+  <rect x="316" y="48" width="112" height="144" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+  <text x="108" y="126" text-anchor="middle" fill="#5b21b6" font-family="system-ui, sans-serif" font-size="15" font-weight="700">代理协议</text>
+  <text x="240" y="126" text-anchor="middle" fill="#5b21b6" font-family="system-ui, sans-serif" font-size="15" font-weight="700">线路架构</text>
+  <text x="372" y="126" text-anchor="middle" fill="#5b21b6" font-family="system-ui, sans-serif" font-size="15" font-weight="700">故障排查</text>
+</svg>

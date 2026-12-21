@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="跳跳鱼加速器不限流量上限与本站注册永久6折专属福利图">
+  <defs>
+    <linearGradient id="ttyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="14" fill="url(#ttyBg)"/>
+  <rect x="38" y="34" width="166" height="32" rx="16" fill="#0284c7" stroke="#7dd3fc"/>
+  <text x="121" y="55" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">本站唯一永久 6 折</text>
+  <text x="38" y="118" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="800">跳跳鱼加速器</text>
+  <text x="38" y="154" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="17" font-weight="600">不限制流量上限 · 每日签到免费领 30 分钟</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="38" y="192" width="176" height="122" rx="12" fill="#0c4a6e" stroke="#38bdf8"/>
+    <text x="126" y="232" text-anchor="middle" fill="#38bdf8" font-size="22" font-weight="800">不限流量</text>
+    <text x="126" y="264" text-anchor="middle" fill="#e0f2fe" font-size="12">按时长畅用不限 GB</text>
+    <text x="126" y="286" text-anchor="middle" fill="#bae6fd" font-size="11">告别流量额度焦虑</text>
+
+    <rect x="232" y="192" width="176" height="122" rx="12" fill="#0c4a6e" stroke="#38bdf8"/>
+    <text x="320" y="232" text-anchor="middle" fill="#fde047" font-size="22" font-weight="800">永久 6 折</text>
+    <text x="320" y="264" text-anchor="middle" fill="#e0f2fe" font-size="12">新购与续费同享折扣</text>
+    <text x="320" y="286" text-anchor="middle" fill="#bae6fd" font-size="11">本站专属链接注册</text>
+
+    <rect x="426" y="192" width="176" height="122" rx="12" fill="#0c4a6e" stroke="#38bdf8"/>
+    <text x="514" y="232" text-anchor="middle" fill="#34d399" font-size="22" font-weight="800">邀请返利</text>
+    <text x="514" y="264" text-anchor="middle" fill="#e0f2fe" font-size="12">双方各得 1 天 VIP</text>
+    <text x="514" y="286" text-anchor="middle" fill="#bae6fd" font-size="11">好友购 VIP 再赠 1/3</text>
+  </g>
+</svg>

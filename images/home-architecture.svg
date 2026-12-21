@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" role="img" aria-label="机场节点知识库内容结构示意图">
+  <rect width="560" height="340" rx="14" fill="#f8fafc"/>
+  <rect x="180" y="26" width="200" height="52" rx="10" fill="#1d4ed8"/>
+  <text x="280" y="57" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">vpnshare.blog 知识库</text>
+  <path d="M280 78v30M100 108h360M100 108v24M280 108v24M460 108v24" stroke="#94a3b8" stroke-width="2.5" fill="none"/>
+  <rect x="26" y="132" width="148" height="68" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="100" y="160" text-anchor="middle" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">选型与推荐</text>
+  <text x="100" y="182" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="12">推荐 · 排行 · 测评</text>
+  <rect x="206" y="132" width="148" height="68" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="280" y="160" text-anchor="middle" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">原理与知识库</text>
+  <text x="280" y="182" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="12">协议 · 线路 · 排障</text>
+  <rect x="386" y="132" width="148" height="68" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="460" y="160" text-anchor="middle" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">实践与更新</text>
+  <text x="460" y="182" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="12">教程 · 博客 · 勘误</text>
+  <path d="M100 200v34M280 200v34M460 200v34M100 234h360" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+  <rect x="70" y="250" width="420" height="58" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="280" y="276" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="14" font-weight="600">站内搜索 + 统一服务数据表 + 定期核验更新</text>
+  <text x="280" y="296" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="12">清晰表达 · 便于读者查阅与长期维护</text>
+</svg>

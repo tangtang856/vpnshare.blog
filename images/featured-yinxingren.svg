@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="隐形人机场 IEPL 纯专线千兆晚高峰评测封面图">
+  <defs>
+    <linearGradient id="yxBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="14" fill="url(#yxBg)"/>
+  <rect x="38" y="34" width="164" height="32" rx="16" fill="#059669" stroke="#6ee7b7"/>
+  <text x="120" y="55" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">9.6 分 · IEPL 纯专线</text>
+  <text x="38" y="118" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="800">隐形人机场深度测评</text>
+  <text x="38" y="154" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="17" font-weight="600">千兆晚高峰零卡顿 · 双 ISP 原生落地 · 5-8 设备</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="38" y="192" width="272" height="122" rx="12" fill="#065f46" stroke="#34d399"/>
+    <text x="174" y="232" text-anchor="middle" fill="#a7f3d0" font-size="14" font-weight="600">纯专线入门版</text>
+    <text x="174" y="268" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="800">¥24/月 · 144GB</text>
+    <text x="174" y="296" text-anchor="middle" fill="#d1fae5" font-size="12">支持 5 设备 · SS / Trojan / Hysteria2</text>
+
+    <rect x="330" y="192" width="272" height="122" rx="12" fill="#065f46" stroke="#34d399"/>
+    <text x="466" y="232" text-anchor="middle" fill="#fde047" font-size="14" font-weight="600">纯专线主力版</text>
+    <text x="466" y="268" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="800">¥48/月 · 350GB</text>
+    <text x="466" y="296" text-anchor="middle" fill="#d1fae5" font-size="12">支持 8 设备 · 全系 AI 与 4K 解锁</text>
+  </g>
+</svg>

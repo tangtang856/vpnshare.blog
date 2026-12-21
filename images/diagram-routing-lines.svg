@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="直连、公网中转与 IEPL/IPLC 专线架构对比图">
+  <rect width="640" height="360" rx="14" fill="#f8fafc"/>
+  <text x="320" y="38" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="18" font-weight="700">直连、公网中转与 IEPL/IPLC 专线路径对比</text>
+  <!-- Row 1: Direct -->
+  <rect x="28" y="64" width="584" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="44" y="82" width="110" height="40" rx="8" fill="#f1f5f9"/>
+  <text x="99" y="107" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="13" font-weight="700">直连线路</text>
+  <line x1="170" y1="102" x2="430" y2="102" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="300" y="92" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">普通公网跨境（晚高峰易拥堵）</text>
+  <rect x="446" y="82" width="148" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="520" y="107" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="12">成本低 · 波动较大</text>
+
+  <!-- Row 2: Relay -->
+  <rect x="28" y="156" width="584" height="76" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="44" y="174" width="110" height="40" rx="8" fill="#eff6ff"/>
+  <text x="99" y="199" text-anchor="middle" fill="#1d4ed8" font-family="system-ui, sans-serif" font-size="13" font-weight="700">公网中转</text>
+  <line x1="170" y1="194" x2="258" y2="194" stroke="#3b82f6" stroke-width="2.5"/>
+  <rect x="258" y="176" width="96" height="36" rx="8" fill="#dbeafe"/>
+  <text x="306" y="199" text-anchor="middle" fill="#1e40af" font-family="system-ui, sans-serif" font-size="12" font-weight="600">国内中转</text>
+  <line x1="354" y1="194" x2="430" y2="194" stroke="#3b82f6" stroke-width="2.5"/>
+  <rect x="446" y="174" width="148" height="40" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="520" y="199" text-anchor="middle" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="12">性价比高 · 较稳定</text>
+
+  <!-- Row 3: IEPL/IPLC -->
+  <rect x="28" y="248" width="584" height="80" rx="10" fill="#ffffff" stroke="#34d399" stroke-width="2"/>
+  <rect x="44" y="268" width="110" height="40" rx="8" fill="#ecfdf5"/>
+  <text x="99" y="293" text-anchor="middle" fill="#047857" font-family="system-ui, sans-serif" font-size="13" font-weight="700">IEPL/IPLC 专线</text>
+  <line x1="170" y1="288" x2="244" y2="288" stroke="#10b981" stroke-width="3"/>
+  <rect x="244" y="270" width="124" height="36" rx="8" fill="#10b981"/>
+  <text x="306" y="293" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="700">内网私有专线</text>
+  <line x1="368" y1="288" x2="430" y2="288" stroke="#10b981" stroke-width="3"/>
+  <rect x="446" y="268" width="148" height="40" rx="8" fill="#ecfdf5" stroke="#34d399"/>
+  <text x="520" y="293" text-anchor="middle" fill="#065f46" font-family="system-ui, sans-serif" font-size="12" font-weight="700">低延迟 · 晚高峰稳</text>
+</svg>

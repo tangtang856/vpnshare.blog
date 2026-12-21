@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>直连、中转与 IEPL/IPLC 专线有什么区别 | 机场节点知识库</title>
+  <meta name="description" content="拆解机场节点常见的直连、公网中转与 IEPL/IPLC 专线三种传输架构，说明它们在延迟、晚高峰稳定性与套餐成本上的真实差异。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vpnshare.blog/kb/routing-and-lines.html">
+  <link rel="icon" type="image/svg+xml" href="../images/logo-mark.svg">
+  <meta property="og:site_name" content="机场节点知识库">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="直连、中转与 IEPL/IPLC 专线有什么区别">
+  <meta property="og:description" content="对比直连、公网中转与 IEPL/IPLC 专线在延迟、稳定性与成本上的差异。">
+  <meta property="og:url" content="https://vpnshare.blog/kb/routing-and-lines.html">
+  <meta property="og:image" content="https://vpnshare.blog/images/card-kb.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://vpnshare.blog/" },
+          { "@type": "ListItem", "position": 2, "name": "知识库", "item": "https://vpnshare.blog/kb/" },
+          { "@type": "ListItem", "position": 3, "name": "直连、中转与专线区别", "item": "https://vpnshare.blog/kb/routing-and-lines.html" }
+        ]
+      },
+      {
+        "@type": "TechArticle",
+        "headline": "直连、中转与 IEPL/IPLC 专线有什么区别",
+        "datePublished": "2027-12-09",
+        "dateModified": "2027-12-19",
+        "author": { "@type": "Organization", "name": "vpnshare.blog 编辑组" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../" id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><img src="../images/logo-mark.svg" alt="机场节点知识库标志" width="30" height="30"><span>VPN分享</span></a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="index.html" aria-current="page">知识库</a><a href="../tutorials/index.html">使用教程</a><a href="../blog/index.html">博客文章</a><a href="../about.html">关于</a>
+      </nav>
+      <!-- VS_CONTACT_MENU_START --><details class="contact-menu">
+        <summary class="contact-trigger">联络我们</summary>
+        <div class="contact-popover" role="region" aria-label="官方联系方式">
+          <div class="contact-pop-head">联络我们 · 商务与选型咨询</div>
+          <p class="contact-pop-sub">商务合作、品牌评测收录、价格勘误或选型建议，欢迎通过以下官方渠道直连：</p>
+          <div class="contact-actions">
+            <a class="contact-btn" href="mailto:xintangtang888@gmail.com?subject=%E6%9D%A5%E8%87%AA%20vpnshare.blog%20%E7%9A%84%E5%92%A8%E8%AF%A2">
+              <span class="contact-btn-left">
+                <span class="contact-icon contact-icon-gmail" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </span>
+                <span>
+                  <span class="contact-btn-label">Gmail 官方邮箱</span>
+                  <span class="contact-btn-val">xintangtang888@gmail.com</span>
+                </span>
+              </span>
+              <span class="contact-btn-go">发邮件 &rarr;</span>
+            </a>
+            <a class="contact-btn" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+              <span class="contact-btn-left">
+                <span class="contact-icon contact-icon-tg" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M21.9 4.6c.3-1.2-.5-1.7-1.5-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.7c.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l2.3-14.4z"/></svg>
+                </span>
+                <span>
+                  <span class="contact-btn-label">Telegram 即时联络</span>
+                  <span class="contact-btn-val">@xintangtang</span>
+                </span>
+              </span>
+              <span class="contact-btn-go">去对话 &rarr;</span>
+            </a>
+          </div>
+          <div class="contact-pop-foot">
+            <span>常规咨询 24h 内响应</span>
+            <a href="../contact.html">联系详情页 &rarr;</a>
+          </div>
+        </div>
+      </details><!-- VS_CONTACT_MENU_END -->
+      <div class="search-wrap">
+        <input id="site-search-input" class="search-input" type="search" placeholder="搜索知识库与教程..." aria-label="搜索全站内容">
+        <div id="site-search-results" class="search-results" role="region" aria-label="搜索结果"></div>
+      </div>
+      <details class="mobile-nav">
+        <summary>菜单</summary>
+        <div class="mobile-nav-panel">
+          <a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="index.html">知识库</a><a href="../tutorials/index.html">使用教程</a><a href="../blog/index.html">博客文章</a><a href="../about.html">关于本站</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <div class="container page-shell">
+    <aside class="sidebar" aria-label="知识库侧边栏">
+      <div class="sidebar-title">知识库总览</div>
+      <ul><li><a href="index.html">按主题浏览条目</a></li></ul>
+      <div class="sidebar-title">协议与线路原理</div>
+      <ul>
+        <li><a href="protocol-comparison.html">常见代理协议对比</a></li>
+        <li><a href="routing-and-lines.html" aria-current="page">直连、中转与专线区别</a></li>
+      </ul>
+      <div class="sidebar-title">排障与常见问答</div>
+      <ul><li><a href="troubleshooting-checklist.html">订阅失败与节点连不上排查</a></li></ul>
+    </aside>
+
+    <main class="article-content">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">知识库</a></li>
+          <li aria-current="page">直连、中转与专线区别</li>
+        </ol>
+      </nav>
+
+      <article>
+        <h1>直连、中转与 IEPL/IPLC 专线有什么区别</h1>
+        <div class="meta-box">
+          <div class="meta-line">
+            <span class="badge badge-brand">知识库</span>
+            <span>发布：<time datetime="2027-12-09">2027-12-09</time></span>
+            <span>更新：<time datetime="2027-12-19">2027-12-19</time></span>
+            <span>作者：vpnshare.blog 编辑组</span>
+          </div>
+          <p class="summary-text"><strong>摘要：</strong>解析直连、公网中转与 IEPL/IPLC 专线三种常见线路传输架构，说明它们对晚高峰延迟、丢包和月费成本的影响。</p>
+          <div class="tags"><span class="tag"># 线路架构</span><span class="tag"># IEPL专线</span><span class="tag"># 中转节点</span></div>
+        </div>
+
+        <h2>1. 直连线路（Direct）</h2>
+        <p>用户设备直接连接海外服务器，中间不经过国内转发节点。成本最低，但受公网国际出口拥堵影响大，晚高峰容易出现高延迟和丢包。</p>
+
+        <h2>2. 公网中转（Relay / Transit）</h2>
+        <p>流量先到达国内网络质量较好的中转机房，再经由优化后的公网国际出口转发至海外落地节点。稳定性明显优于普通直连，成本适中，适合高性价比日常使用。</p>
+
+        <h2>3. IEPL / IPLC 专线</h2>
+        <p>通过运营商级私有跨境专线传输，避开普通公网国际出口拥堵。延迟更低、晚高峰丢包率极低，但带宽采购成本高，套餐单价通常更高，部分节点可能设置流量倍率。</p>
+
+        <h2>选型对照表</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>需求类型</th><th>推荐优先考虑</th><th>对应栏目</th></tr></thead>
+            <tbody>
+              <tr><td>预算有限、轻度查资料</td><td>公网中转方案</td><td><a href="../recommend/beginner-selection-guide.html">新手与日常用户选型指南</a></td></tr>
+              <tr><td>每天高频办公、看高清视频</td><td>多入口中转 + IEPL 专线</td><td><a href="../ranking/index.html">机场排行</a></td></tr>
+              <tr><td>临时备用订阅</td><td>按量计费不限时套餐</td><td><a href="../recommend/index.html">机场推荐</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+      <!-- VS_ENHANCED_START -->
+      <nav class="article-pager" aria-label="上一篇与下一篇导航">
+        <a class="pager-link pager-prev" href="protocol-comparison.html">
+          <span class="pager-dir">&larr; 上一篇</span>
+          <span class="pager-title">常见代理协议对比：Shadowsocks、Troja…</span>
+        </a>
+        <a class="pager-link pager-center" href="index.html">
+          <span class="pager-dir">返回目录</span>
+          <span class="pager-title">知识库总览</span>
+        </a>
+        <a class="pager-link pager-next" href="troubleshooting-checklist.html">
+          <span class="pager-dir">下一篇 &rarr;</span>
+          <span class="pager-title">订阅导入失败与节点连不上排查清单</span>
+        </a>
+      </nav>
+
+      <aside class="quick-hub" aria-label="站内快捷内链导览">
+        <div class="quick-hub-title">继续浏览站内精选栏目</div>
+        <div class="quick-hub-links">
+          <a href="../tutorials/client-setup-quickstart.html">客户端配置入门</a>
+          <a href="../index.html">首页 16 品牌总览</a>
+          <a href="../recommend/index.html">首选机场VPN推荐</a>
+          <a href="../ranking/index.html">16 品牌机场排行</a>
+          <a href="../reviews/index.html">16 品牌独立测评</a>
+          <a href="../tutorials/index.html">30 篇使用教程</a>
+          <a href="../blog/index.html">100 篇博客专栏</a>
+          <a href="../kb/index.html">协议与排障知识库</a>
+        </div>
+      </aside>
+      <!-- VS_ENHANCED_END -->
+
+      <section class="related-box" aria-labelledby="rel-title">
+        <h2 id="rel-title">相关阅读与延伸条目</h2>
+        <div class="card-grid grid-2">
+          <article class="card"><div class="card-body"><div class="card-meta"><span class="badge">知识库</span><time datetime="2027-12-21">2027-12-21</time></div><h3 class="card-title"><a href="protocol-comparison.html">常见代理协议对比</a></h3><p class="card-desc">了解 Shadowsocks、Trojan、VLESS 与 Hysteria2 差异。</p></div></article>
+          <article class="card"><div class="card-body"><div class="card-meta"><span class="badge">机场测评</span><time datetime="2027-12-21">2027-12-21</time></div><h3 class="card-title"><a href="../reviews/yinxingren.html">隐形人机场测评（IEPL 纯专线）</a></h3><p class="card-desc">查看 IEPL 纯专线架构的套餐价格、流量与晚高峰表现。</p></div></article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="footer-title">VPN分享（vpnshare.blog）</div><p>聚焦首选机场VPN推荐、协议原理科普、客户端教程与独立测评的纯静态知识库站点。</p></div>
+        <nav class="footer-col" aria-label="页脚主要栏目"><div class="footer-title">主要栏目</div><ul><li><a href="../recommend/index.html">机场推荐</a></li><li><a href="../ranking/index.html">机场排行</a></li><li><a href="../reviews/index.html">机场测评</a></li><li><a href="index.html">知识库</a></li><li><a href="../tutorials/index.html">使用教程</a></li><li><a href="../blog/index.html">博客文章</a></li></ul></nav>
+        <nav class="footer-col" aria-label="页脚辅助页面"><div class="footer-title">站点说明</div><ul><li><a href="../about.html">关于本站</a></li><li><a href="../contact.html">联系与勘误</a></li><li><a href="../privacy.html">隐私说明</a></li><li><a href="../sitemap.xml">站点地图（XML）</a></li></ul></nav>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2027 VPN分享 (vpnshare.blog)</span><span>内容仅供技术学习与工具选型参考，请遵守所在地法律法规。</span></div>
+    </div>
+  </footer>
+  <script src="../js/search.js" defer></script>
+  <a class="back-to-top" href="#top" aria-label="返回页面顶部">&uarr; 顶部</a>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="客户端配置与规则分流工作流程图">
+  <rect width="720" height="260" rx="14" fill="#f8fafc"/>
+  <text x="360" y="38" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="17" font-weight="700">本地客户端分流连接流程示意图</text>
+  <rect x="34" y="96" width="128" height="72" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="98" y="128" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">用户设备</text>
+  <text x="98" y="148" text-anchor="middle" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">浏览器 / 应用请求</text>
+
+  <path d="M162 132h44" stroke="#2563eb" stroke-width="2.5"/>
+
+  <rect x="206" y="84" width="160" height="96" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="286" y="118" text-anchor="middle" fill="#1d4ed8" font-family="system-ui, sans-serif" font-size="14" font-weight="700">本地代理客户端</text>
+  <text x="286" y="140" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="12">按规则模式分流</text>
+  <text x="286" y="160" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="11">国内直连 / 海外代理</text>
+
+  <path d="M366 112l54-30M366 152l54 30" stroke="#2563eb" stroke-width="2.5"/>
+
+  <rect x="420" y="54" width="264" height="58" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="552" y="80" text-anchor="middle" fill="#166534" font-family="system-ui, sans-serif" font-size="13" font-weight="700">国内站点 → 本地宽带直连（不消耗节点流量）</text>
+  <text x="552" y="98" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="11">保持网银、视频、即时通讯原有低延迟</text>
+
+  <rect x="420" y="152" width="264" height="58" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="552" y="178" text-anchor="middle" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="13" font-weight="700">海外站点 → 加密通道转发至所选节点</text>
+  <text x="552" y="196" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="11">自动测速择优或按地区手动指定落地</text>
+</svg>

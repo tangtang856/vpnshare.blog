@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-label="代理协议选型对比示意图：Shadowsocks、Trojan、VLESS 与 Hysteria2">
+  <rect width="720" height="320" rx="14" fill="#f8fafc"/>
+  <text x="360" y="38" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="18" font-weight="700">常见代理协议定位与典型特点</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="32" y="64" width="152" height="218" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+    <text x="108" y="96" text-anchor="middle" fill="#1d4ed8" font-size="15" font-weight="700">Shadowsocks</text>
+    <text x="108" y="130" text-anchor="middle" fill="#334155" font-size="12">轻量高效</text>
+    <text x="108" y="156" text-anchor="middle" fill="#334155" font-size="12">客户端兼容性广</text>
+    <text x="108" y="182" text-anchor="middle" fill="#334155" font-size="12">常用于专线中转</text>
+
+    <rect x="200" y="64" width="152" height="218" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+    <text x="276" y="96" text-anchor="middle" fill="#15803d" font-size="15" font-weight="700">Trojan</text>
+    <text x="276" y="130" text-anchor="middle" fill="#334155" font-size="12">基于标准 TLS</text>
+    <text x="276" y="156" text-anchor="middle" fill="#334155" font-size="12">伪装自然稳定</text>
+    <text x="276" y="182" text-anchor="middle" fill="#334155" font-size="12">适合长期主力线路</text>
+
+    <rect x="368" y="64" width="152" height="218" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="2"/>
+    <text x="444" y="96" text-anchor="middle" fill="#6d28d9" font-size="15" font-weight="700">VLESS-Reality</text>
+    <text x="444" y="130" text-anchor="middle" fill="#334155" font-size="12">现代抗探测设计</text>
+    <text x="444" y="156" text-anchor="middle" fill="#334155" font-size="12">开销低、扩展性强</text>
+    <text x="444" y="182" text-anchor="middle" fill="#334155" font-size="12">需较新客户端内核</text>
+
+    <rect x="536" y="64" width="152" height="218" rx="10" fill="#ffffff" stroke="#fcd34d" stroke-width="2"/>
+    <text x="612" y="96" text-anchor="middle" fill="#b45309" font-size="15" font-weight="700">Hysteria2</text>
+    <text x="612" y="130" text-anchor="middle" fill="#334155" font-size="12">基于 QUIC/UDP</text>
+    <text x="612" y="156" text-anchor="middle" fill="#334155" font-size="12">弱网抗丢包突出</text>
+    <text x="612" y="182" text-anchor="middle" fill="#334155" font-size="12">受运营商 UDP 策略影响</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240" role="img" aria-label="机场排行栏目插图">
+  <rect width="480" height="240" fill="#f0fdf4"/>
+  <rect x="76" y="120" width="76" height="84" rx="8" fill="#86efac"/>
+  <rect x="202" y="64" width="76" height="140" rx="8" fill="#16a34a"/>
+  <rect x="328" y="96" width="76" height="108" rx="8" fill="#4ade80"/>
+  <text x="114" y="110" text-anchor="middle" fill="#166534" font-family="system-ui, sans-serif" font-size="16" font-weight="700">#2</text>
+  <text x="240" y="54" text-anchor="middle" fill="#14532d" font-family="system-ui, sans-serif" font-size="18" font-weight="700">#1 综合评分</text>
+  <text x="366" y="86" text-anchor="middle" fill="#166534" font-family="system-ui, sans-serif" font-size="16" font-weight="700">#3</text>
+</svg>

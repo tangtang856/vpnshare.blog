@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场节点知识库 vpnshare.blog 封面图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="140" r="180" fill="#3b82f6" fill-opacity="0.16"/>
+  <circle cx="1040" cy="480" r="140" fill="#60a5fa" fill-opacity="0.12"/>
+  <rect x="84" y="96" width="210" height="40" rx="20" fill="#2563eb" fill-opacity="0.35" stroke="#60a5fa"/>
+  <text x="189" y="122" text-anchor="middle" fill="#dbeafe" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600">vpnshare.blog</text>
+  <text x="84" y="238" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="700">机场节点知识库</text>
+  <text x="84" y="308" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="500">首选机场VPN推荐 · 协议科普 · 客户端教程 · 独立测评</text>
+  <g transform="translate(84,380)" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="22">
+    <rect x="0" y="0" width="220" height="58" rx="12" fill="#1e293b" stroke="#475569"/>
+    <text x="110" y="36" text-anchor="middle">场景化选型指南</text>
+    <rect x="244" y="0" width="220" height="58" rx="12" fill="#1e293b" stroke="#475569"/>
+    <text x="354" y="36" text-anchor="middle">透明评测与排行</text>
+    <rect x="488" y="0" width="220" height="58" rx="12" fill="#1e293b" stroke="#475569"/>
+    <text x="598" y="36" text-anchor="middle">图文教程与排障</text>
+  </g>
+</svg>

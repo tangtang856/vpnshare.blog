@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>使用教程（30 篇）：Windows / macOS / iOS / Android 与路由器配置指南 | 机场节点知识库</title>
+  <meta name="description" content="系统整理 30 篇机场节点与代理客户端使用教程，涵盖 Windows、macOS、iOS、Android、Linux、OpenWrt 软路由安装、订阅导入、规则分流与实战技巧。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vpnshare.blog/tutorials/">
+  <link rel="icon" type="image/svg+xml" href="../images/logo-mark.svg">
+  <meta property="og:site_name" content="机场节点知识库">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="使用教程（30 篇）：全平台客户端安装与规则分流指南 | 机场节点知识库">
+  <meta property="og:description" content="30 篇面向普通读者的全平台代理客户端配置与分流实战教程。">
+  <meta property="og:url" content="https://vpnshare.blog/tutorials/">
+  <meta property="og:image" content="https://vpnshare.blog/images/card-tutorials.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://vpnshare.blog/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://vpnshare.blog/tutorials/"}]},{"@type":"CollectionPage","name":"使用教程（30 篇）","url":"https://vpnshare.blog/tutorials/","inLanguage":"zh-CN"}]}
+  </script>
+</head>
+<body data-root="../" id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><img src="../images/logo-mark.svg" alt="机场节点知识库标志" width="30" height="30"><span>VPN分享</span></a>
+      <nav class="main-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="../kb/index.html">知识库</a><a href="../tutorials/index.html" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a><a href="../about.html">关于</a></nav>
+      <!-- VS_CONTACT_MENU_START --><details class="contact-menu">
+        <summary class="contact-trigger">联络我们</summary>
+        <div class="contact-popover" role="region" aria-label="官方联系方式">
+          <div class="contact-pop-head">联络我们 · 商务与选型咨询</div>
+          <p class="contact-pop-sub">商务合作、品牌评测收录、价格勘误或选型建议，欢迎通过以下官方渠道直连：</p>
+          <div class="contact-actions">
+            <a class="contact-btn" href="mailto:xintangtang888@gmail.com?subject=%E6%9D%A5%E8%87%AA%20vpnshare.blog%20%E7%9A%84%E5%92%A8%E8%AF%A2">
+              <span class="contact-btn-left">
+                <span class="contact-icon contact-icon-gmail" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </span>
+                <span>
+                  <span class="contact-btn-label">Gmail 官方邮箱</span>
+                  <span class="contact-btn-val">xintangtang888@gmail.com</span>
+                </span>
+              </span>
+              <span class="contact-btn-go">发邮件 &rarr;</span>
+            </a>
+            <a class="contact-btn" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+              <span class="contact-btn-left">
+                <span class="contact-icon contact-icon-tg" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M21.9 4.6c.3-1.2-.5-1.7-1.5-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.7c.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l2.3-14.4z"/></svg>
+                </span>
+                <span>
+                  <span class="contact-btn-label">Telegram 即时联络</span>
+                  <span class="contact-btn-val">@xintangtang</span>
+                </span>
+              </span>
+              <span class="contact-btn-go">去对话 &rarr;</span>
+            </a>
+          </div>
+          <div class="contact-pop-foot">
+            <span>常规咨询 24h 内响应</span>
+            <a href="../contact.html">联系详情页 &rarr;</a>
+          </div>
+        </div>
+      </details><!-- VS_CONTACT_MENU_END -->
+      <div class="search-wrap">
+        <input id="site-search-input" class="search-input" type="search" placeholder="搜索品牌、教程或文章..." aria-label="搜索全站内容">
+        <div id="site-search-results" class="search-results" role="region" aria-label="搜索结果"></div>
+      </div>
+      <details class="mobile-nav">
+        <summary>菜单</summary>
+        <div class="mobile-nav-panel"><a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="../kb/index.html">知识库</a><a href="../tutorials/index.html">使用教程</a><a href="../blog/index.html">博客文章</a><a href="../about.html">关于</a></div>
+      </details>
+    </div>
+  </header>
+
+  <div class="container page-shell">
+    <aside class="sidebar" aria-label="使用教程侧边栏">
+      <div class="sidebar-title">使用教程（30 篇）</div>
+      <ul>
+        <li><a href="index.html" aria-current="page">全部教程总览</a></li>
+        <li><a href="client-setup-quickstart.html">通用新手入门 4 步曲</a></li>
+        <li><a href="windows-clash-verge-rev-guide.html">Windows Clash Verge Rev</a></li>
+        <li><a href="macos-clash-verge-rev-guide.html">macOS Clash Verge Rev</a></li>
+        <li><a href="ios-shadowrocket-guide.html">iOS Shadowrocket 小火箭</a></li>
+        <li><a href="android-clash-meta-guide.html">Android Clash Meta</a></li>
+        <li><a href="openwrt-openclash-setup.html">OpenWrt OpenClash 软路由</a></li>
+      </ul>
+      <div class="sidebar-title">配套排障</div>
+      <ul>
+        <li><a href="../kb/troubleshooting-checklist.html">故障排查清单</a></li>
+        <li><a href="../kb/protocol-comparison.html">代理协议对比</a></li>
+      </ul>
+    </aside>
+
+    <main class="article-content">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li aria-current="page">使用教程</li>
+        </ol>
+      </nav>
+
+      <h1>使用教程（共 30 篇）：全平台客户端安装、订阅导入与分流实战</h1>
+      <p>覆盖 Windows、macOS、iOS、Android、Linux、OpenWrt 软路由以及 AI/流媒体分流、防 DNS 泄漏与多机场双订阅配置，点击下方分类标签可即时筛选。</p>
+
+      <div class="filter-bar" role="group" aria-label="按平台与主题筛选教程">
+        <button type="button" class="filter-btn active" data-filter-tag="">全部教程（30）</button>
+        <button type="button" class="filter-btn" data-filter-tag="入门必读">入门必读</button>
+        <button type="button" class="filter-btn" data-filter-tag="Windows">Windows</button>
+        <button type="button" class="filter-btn" data-filter-tag="macOS">macOS</button>
+        <button type="button" class="filter-btn" data-filter-tag="iOS">iOS</button>
+        <button type="button" class="filter-btn" data-filter-tag="Android">Android</button>
+        <button type="button" class="filter-btn" data-filter-tag="Linux与路由器">Linux与路由器</button>
+        <button type="button" class="filter-btn" data-filter-tag="分流与进阶">分流与进阶</button>
+        <button type="button" class="filter-btn" data-filter-tag="场景实战">场景实战</button>
+        <button type="button" class="filter-btn" data-filter-tag="安全与维护">安全与维护</button>
+      </div>
+
+      <div class="card-grid grid-2" data-paginate="12">
+        <article class="card" data-tags="入门必读,新手入门,客户端配置,规则分流">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">入门必读</span><time datetime="2027-12-21">2027-12-21</time></div>
+            <h3 class="card-title"><a href="client-setup-quickstart.html">1. 从零开始：客户端安装、订阅导入与分流规则配置</a></h3>
+            <p class="card-desc">面向普通用户的通用上手教程，四步完成客户端获取、订阅导入、规则分流模式开启与连通性验证。</p>
+            <div class="tags"><span class="tag"># 新手入门</span><span class="tag"># 客户端配置</span><span class="tag"># 规则分流</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Windows,Windows,Clash Verge Rev,Mihomo">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Windows</span><time datetime="2027-12-20">2027-12-20</time></div>
+            <h3 class="card-title"><a href="windows-clash-verge-rev-guide.html">2. Windows 端 Clash Verge Rev 安装与配置图文指南</a></h3>
+            <p class="card-desc">详细介绍 Windows 10/11 安装 Clash Verge Rev、导入机场订阅、开启 TUN 虚拟网卡与开机自启的完整流程。</p>
+            <div class="tags"><span class="tag"># Windows</span><span class="tag"># Clash Verge Rev</span><span class="tag"># Mihomo</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Windows,Windows,v2rayN,VLESS,Hysteria2">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Windows</span><time datetime="2027-12-20">2027-12-20</time></div>
+            <h3 class="card-title"><a href="windows-v2rayn-setup.html">3. Windows 端 v2rayN 配置 VLESS、Trojan 与 Hysteria2 教程</a></h3>
+            <p class="card-desc">讲解如何在 Windows 上使用 v2rayN 导入订阅、切换 Xray/sing-box 核心、设置路由分流与排查常见报错。</p>
+            <div class="tags"><span class="tag"># Windows</span><span class="tag"># v2rayN</span><span class="tag"># VLESS</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Windows,Windows,FlClash,Mihomo">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Windows</span><time datetime="2027-12-19">2027-12-19</time></div>
+            <h3 class="card-title"><a href="windows-flclash-quickstart.html">4. Windows 端 FlClash 轻量客户端快速上手教程</a></h3>
+            <p class="card-desc">介绍跨平台轻量客户端 FlClash 在 Windows 上的安装、一键订阅导入、节点测速与分流模式配置步骤。</p>
+            <div class="tags"><span class="tag"># Windows</span><span class="tag"># FlClash</span><span class="tag"># Mihomo</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Windows,Windows,Clash Nyanpasu,Mihomo">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Windows</span><time datetime="2027-12-19">2027-12-19</time></div>
+            <h3 class="card-title"><a href="windows-clash-nyanpasu-guide.html">5. Windows 端 Clash Nyanpasu 多内核切换与分流设置</a></h3>
+            <p class="card-desc">手把手演示 Clash Nyanpasu 的安装、Mihomo 内核管理、链式配置覆写与日常稳定运行技巧。</p>
+            <div class="tags"><span class="tag"># Windows</span><span class="tag"># Clash Nyanpasu</span><span class="tag"># Mihomo</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="macOS,macOS,Clash Verge Rev,Apple Silicon">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">macOS</span><time datetime="2027-12-19">2027-12-19</time></div>
+            <h3 class="card-title"><a href="macos-clash-verge-rev-guide.html">6. macOS（Apple Silicon / Intel）安装 Clash Verge Rev 完整教程</a></h3>
+            <p class="card-desc">针对 M1/M2/M3/M4 与 Intel 芯片 Mac 演示 Clash Verge Rev 安装、权限放行、订阅导入与 TUN 配置。</p>
+            <div class="tags"><span class="tag"># macOS</span><span class="tag"># Clash Verge Rev</span><span class="tag"># Apple Silicon</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="macOS,macOS,Surge,规则分流">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">macOS</span><time datetime="2027-12-18">2027-12-18</time></div>
+            <h3 class="card-title"><a href="macos-surge-basic-config.html">7. macOS 端 Surge 订阅导入与基础规则分流教程</a></h3>
+            <p class="card-desc">讲解如何在 macOS 上使用 Surge 导入托管配置、开启增强模式、查看实时请求日志与优化 DNS 策略。</p>
+            <div class="tags"><span class="tag"># macOS</span><span class="tag"># Surge</span><span class="tag"># 规则分流</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="macOS,macOS,sing-box,VLESS,Hysteria2">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">macOS</span><time datetime="2027-12-18">2027-12-18</time></div>
+            <h3 class="card-title"><a href="macos-sing-box-gui-setup.html">8. macOS 端 sing-box 图形客户端配置 VLESS-Reality 与 Hysteria2</a></h3>
+            <p class="card-desc">说明在 macOS 上部署 sing-box 官方客户端导入现代协议订阅、配置虚拟网卡与测试连通性的完整流程。</p>
+            <div class="tags"><span class="tag"># macOS</span><span class="tag"># sing-box</span><span class="tag"># VLESS</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="iOS,iOS,Shadowrocket,小火箭,规则分流">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">iOS</span><time datetime="2027-12-18">2027-12-18</time></div>
+            <h3 class="card-title"><a href="ios-shadowrocket-guide.html">9. iOS / iPadOS 小火箭 Shadowrocket 下载、订阅导入与分流设置</a></h3>
+            <p class="card-desc">手把手演示 iPhone/iPad 使用 Shadowrocket 添加机场订阅、配置延迟测试、开启配置分流与关闭后台耗电技巧。</p>
+            <div class="tags"><span class="tag"># iOS</span><span class="tag"># Shadowrocket</span><span class="tag"># 小火箭</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="iOS,iOS,Stash,Clash,规则分流">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">iOS</span><time datetime="2027-12-17">2027-12-17</time></div>
+            <h3 class="card-title"><a href="ios-stash-mihomo-guide.html">10. iOS 端 Stash 导入 Clash 订阅与多策略组分流教程</a></h3>
+            <p class="card-desc">介绍 iPhone/iPad 使用 Stash 原生导入 Clash/Mihomo 订阅、自定义 AI/流媒体策略组与开启按需连接的方法。</p>
+            <div class="tags"><span class="tag"># iOS</span><span class="tag"># Stash</span><span class="tag"># Clash</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="iOS,iOS,Quantumult X,分流规则">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">iOS</span><time datetime="2027-12-17">2027-12-17</time></div>
+            <h3 class="card-title"><a href="ios-quantumult-x-quickstart.html">11. iOS 端 Quantumult X 圈X 添加机场订阅与分流配置入门</a></h3>
+            <p class="card-desc">讲解 Quantumult X（圈X）导入机场节点订阅、关联远程分流规则、开启策略选优与常见报错处理。</p>
+            <div class="tags"><span class="tag"># iOS</span><span class="tag"># Quantumult X</span><span class="tag"># 分流规则</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Android,Android,Clash Meta,Mihomo">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Android</span><time datetime="2027-12-17">2027-12-17</time></div>
+            <h3 class="card-title"><a href="android-clash-meta-guide.html">12. Android 安卓端 Clash Meta（CMFA）安装与订阅配置教程</a></h3>
+            <p class="card-desc">演示安卓手机安装 Clash Meta for Android、导入机场订阅、开启分应用代理与后台保活设置。</p>
+            <div class="tags"><span class="tag"># Android</span><span class="tag"># Clash Meta</span><span class="tag"># Mihomo</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Android,Android,v2rayNG,VLESS">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Android</span><time datetime="2027-12-16">2027-12-16</time></div>
+            <h3 class="card-title"><a href="android-v2rayng-setup.html">13. Android 端 v2rayNG 导入订阅与绕过局域网及大陆设置</a></h3>
+            <p class="card-desc">面向安卓用户的 v2rayNG 轻量配置教程，涵盖订阅分组添加、真连接测速、绕过大陆路由与分应用代理。</p>
+            <div class="tags"><span class="tag"># Android</span><span class="tag"># v2rayNG</span><span class="tag"># VLESS</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Android,Android,NekoBox,Hysteria2,sing-box">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Android</span><time datetime="2027-12-16">2027-12-16</time></div>
+            <h3 class="card-title"><a href="android-nekobox-hysteria2-guide.html">14. Android 端 NekoBox 配置 Hysteria2 与 VLESS-Reality 指南</a></h3>
+            <p class="card-desc">讲解如何在安卓端通过 NekoBox（sing-box 内核）顺畅运行 Hysteria2、VLESS-Reality 等新一代代理协议。</p>
+            <div class="tags"><span class="tag"># Android</span><span class="tag"># NekoBox</span><span class="tag"># Hysteria2</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Linux与路由器,Linux,Ubuntu,终端代理,Mihomo">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Linux与路由器</span><time datetime="2027-12-16">2027-12-16</time></div>
+            <h3 class="card-title"><a href="linux-desktop-proxy-setup.html">15. Linux（Ubuntu / Fedora）桌面端与终端代理配置完整指南</a></h3>
+            <p class="card-desc">针对 Linux 开发者与桌面用户，说明图形客户端配置、TUN 模式开启以及 Git/npm/apt/Docker 终端走代理的实用方法。</p>
+            <div class="tags"><span class="tag"># Linux</span><span class="tag"># Ubuntu</span><span class="tag"># 终端代理</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Linux与路由器,OpenWrt,OpenClash,软路由,透明代理">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Linux与路由器</span><time datetime="2027-12-15">2027-12-15</time></div>
+            <h3 class="card-title"><a href="openwrt-openclash-setup.html">16. OpenWrt 软路由 OpenClash 导入订阅与透明代理入门</a></h3>
+            <p class="card-desc">讲解如何在家庭 OpenWrt 软路由上配置 OpenClash，实现全家手机、电视、游戏机免装客户端自动分流上网。</p>
+            <div class="tags"><span class="tag"># OpenWrt</span><span class="tag"># OpenClash</span><span class="tag"># 软路由</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="Linux与路由器,OpenWrt,PassWall,路由器">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">Linux与路由器</span><time datetime="2027-12-15">2027-12-15</time></div>
+            <h3 class="card-title"><a href="openwrt-passwall-quickstart.html">17. OpenWrt 端 PassWall 订阅管理与分流模式配置教程</a></h3>
+            <p class="card-desc">介绍在性能有限的路由器上使用轻量级 PassWall 插件导入机场订阅、开启中国列表分流与故障切换的方法。</p>
+            <div class="tags"><span class="tag"># OpenWrt</span><span class="tag"># PassWall</span><span class="tag"># 路由器</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="分流与进阶,规则分流,全局模式,新手入门">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">分流与进阶</span><time datetime="2027-12-15">2027-12-15</time></div>
+            <h3 class="card-title"><a href="rule-mode-vs-global-mode.html">18. 规则模式、全局模式与直连模式的区别及正确切换时机</a></h3>
+            <p class="card-desc">清晰解释代理客户端三种核心运行模式的流量走向，告诉你什么时候用规则模式、什么时候才需要临时切换全局模式。</p>
+            <div class="tags"><span class="tag"># 规则分流</span><span class="tag"># 全局模式</span><span class="tag"># 新手入门</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="分流与进阶,TUN模式,系统代理,桌面端">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">分流与进阶</span><time datetime="2027-12-14">2027-12-14</time></div>
+            <h3 class="card-title"><a href="tun-mode-vs-system-proxy.html">19. 系统代理与 TUN 模式有什么区别？什么时候需要开启 TUN</a></h3>
+            <p class="card-desc">对比系统代理与 TUN 虚拟网卡模式的底层原理，解决浏览器能上网但命令行、桌面软件或游戏走不了代理的难题。</p>
+            <div class="tags"><span class="tag"># TUN模式</span><span class="tag"># 系统代理</span><span class="tag"># 桌面端</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="分流与进阶,DNS防泄漏,隐私安全,规则分流">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">分流与进阶</span><time datetime="2027-12-14">2027-12-14</time></div>
+            <h3 class="card-title"><a href="dns-leak-check-and-fix.html">20. DNS 泄漏是什么？如何检测并正确配置防 DNS 污染</a></h3>
+            <p class="card-desc">用通俗方式解释 DNS 污染与 DNS 泄漏的区别，提供 3 步检测方法与客户端防泄漏配置建议。</p>
+            <div class="tags"><span class="tag"># DNS防泄漏</span><span class="tag"># 隐私安全</span><span class="tag"># 规则分流</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="场景实战,AI分流,ChatGPT,Claude,Gemini">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">场景实战</span><time datetime="2027-12-14">2027-12-14</time></div>
+            <h3 class="card-title"><a href="ai-tools-routing-guide.html">21. ChatGPT、Claude 与 Gemini 专用分流节点配置教程</a></h3>
+            <p class="card-desc">解决使用海外 AI 工具时因节点地区不符（如香港节点受限）导致无法访问的问题，教你配置专属 AI 策略组。</p>
+            <div class="tags"><span class="tag"># AI分流</span><span class="tag"># ChatGPT</span><span class="tag"># Claude</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="场景实战,流媒体,Netflix,YouTube 4K,分流">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">场景实战</span><time datetime="2027-12-13">2027-12-13</time></div>
+            <h3 class="card-title"><a href="streaming-4k-node-config.html">22. Netflix、Disney+ 与 YouTube 4K 流畅播放节点配置技巧</a></h3>
+            <p class="card-desc">讲解如何挑选原生解锁节点、设置流媒体专用策略组并优化晚高峰 4K 缓冲体验。</p>
+            <div class="tags"><span class="tag"># 流媒体</span><span class="tag"># Netflix</span><span class="tag"># YouTube 4K</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="分流与进阶,双订阅,备用方案,稳定性">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">分流与进阶</span><time datetime="2027-12-13">2027-12-13</time></div>
+            <h3 class="card-title"><a href="multi-airport-backup-strategy.html">23. 主力 + 备用双订阅配置方法：彻底告别单机场维护断联</a></h3>
+            <p class="card-desc">教你如何在客户端中同时管理一个专线主力订阅与一个低价/不限时备用订阅，实现无缝应急切换。</p>
+            <div class="tags"><span class="tag"># 双订阅</span><span class="tag"># 备用方案</span><span class="tag"># 稳定性</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="安全与维护,订阅安全,隐私保护,防泄露">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">安全与维护</span><time datetime="2027-12-13">2027-12-13</time></div>
+            <h3 class="card-title"><a href="subscription-security-best-practices.html">24. 机场订阅链接安全与防泄露操作清单</a></h3>
+            <p class="card-desc">订阅链接等同于账号密码，本文说明订阅泄露的常见途径、如何安全使用订阅转换以及泄露后的紧急处置步骤。</p>
+            <div class="tags"><span class="tag"># 订阅安全</span><span class="tag"># 隐私保护</span><span class="tag"># 防泄露</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="分流与进阶,测速方法,延迟,晚高峰">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">分流与进阶</span><time datetime="2027-12-12">2027-12-12</time></div>
+            <h3 class="card-title"><a href="speed-test-methodology-guide.html">25. 如何正确测试机场节点延迟与真实晚高峰速度</a></h3>
+            <p class="card-desc">为什么客户端里显示的 ms 延迟不等于实际网速？教你用科学方法测试真实单线程速率与晚高峰稳定性。</p>
+            <div class="tags"><span class="tag"># 测速方法</span><span class="tag"># 延迟</span><span class="tag"># 晚高峰</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="场景实战,Apple TV,PS5,Switch,局域网共享">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">场景实战</span><time datetime="2027-12-12">2027-12-12</time></div>
+            <h3 class="card-title"><a href="apple-tv-and-console-proxy-guide.html">26. Apple TV、PS5 与 Switch 借助局域网共享代理配置教程</a></h3>
+            <p class="card-desc">无需刷软路由，直接通过同一局域网内的电脑或手机客户端「允许局域网连接」功能，让电视盒子与游戏机走代理。</p>
+            <div class="tags"><span class="tag"># Apple TV</span><span class="tag"># PS5</span><span class="tag"># Switch</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="场景实战,校园网,公司内网,Trojan,443端口">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">场景实战</span><time datetime="2027-12-12">2027-12-12</time></div>
+            <h3 class="card-title"><a href="campus-and-office-network-tips.html">27. 校园网与公司内网环境下稳定连接机场节点的配置技巧</a></h3>
+            <p class="card-desc">针对校园网、企业 Wi-Fi 常见的端口限制与 UDP 封锁问题，总结端口选择、协议切换与认证页绕过技巧。</p>
+            <div class="tags"><span class="tag"># 校园网</span><span class="tag"># 公司内网</span><span class="tag"># Trojan</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="安全与维护,配置迁移,换机指南,备份">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">安全与维护</span><time datetime="2027-12-11">2027-12-11</time></div>
+            <h3 class="card-title"><a href="client-backup-and-migration.html">28. 更换电脑或手机时如何快速备份与迁移代理配置</a></h3>
+            <p class="card-desc">换新手机或重装系统不用从头折腾，3 分钟学会导出自定义规则、同步订阅链接并安全清理旧设备。</p>
+            <div class="tags"><span class="tag"># 配置迁移</span><span class="tag"># 换机指南</span><span class="tag"># 备份</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="场景实战,开发者,Git,npm,pip,终端代理">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">场景实战</span><time datetime="2027-12-11">2027-12-11</time></div>
+            <h3 class="card-title"><a href="git-npm-pip-terminal-proxy.html">29. 开发者专享：Git、npm、pip 与 Homebrew 加速配置指南</a></h3>
+            <p class="card-desc">针对程序员日常 clone 代码、安装依赖慢或超时问题，汇总 Git、npm、pip、curl 配合本地代理端口的精准命令。</p>
+            <div class="tags"><span class="tag"># 开发者</span><span class="tag"># Git</span><span class="tag"># npm</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="分流与进阶,自定义规则,白名单,DOMAIN-SUFFIX">
+          <div class="card-body">
+            <div class="card-meta"><span class="badge badge-brand">分流与进阶</span><time datetime="2027-12-11">2027-12-11</time></div>
+            <h3 class="card-title"><a href="custom-direct-proxy-rules.html">30. 自定义分流规则入门：指定某网站强制直连或走特定节点</a></h3>
+            <p class="card-desc">遇到个别国内小众网站误走代理，或海外新站未收录到规则中？教你用 3 条最常用规则语法精准接管域名走向。</p>
+            <div class="tags"><span class="tag"># 自定义规则</span><span class="tag"># 白名单</span><span class="tag"># DOMAIN-SUFFIX</span></div>
+          </div>
+        </article>
+      </div>
+      <nav class="pagination-bar" id="list-pagination" aria-label="分页导航"></nav>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="footer-title">VPN分享（vpnshare.blog）</div><p>聚焦首选机场VPN推荐、协议原理科普、客户端教程与独立测评的纯静态知识库站点。</p></div>
+        <nav class="footer-col" aria-label="页脚主要栏目"><div class="footer-title">主要栏目</div><ul><li><a href="../recommend/index.html">机场推荐</a></li><li><a href="../ranking/index.html">机场排行</a></li><li><a href="../reviews/index.html">机场测评</a></li><li><a href="../kb/index.html">知识库</a></li><li><a href="../tutorials/index.html">使用教程</a></li><li><a href="../blog/index.html">博客文章</a></li></ul></nav>
+        <nav class="footer-col" aria-label="页脚辅助页面"><div class="footer-title">站点说明</div><ul><li><a href="../about.html">关于本站</a></li><li><a href="../contact.html">联系与勘误</a></li><li><a href="../privacy.html">隐私说明</a></li><li><a href="../sitemap.xml">站点地图（XML）</a></li></ul></nav>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2027 VPN分享 (vpnshare.blog)</span><span>内容仅供技术学习与工具选型参考，请遵守所在地法律法规。</span></div>
+    </div>
+  </footer>
+  <script src="../js/search.js" defer></script>
+  <a class="back-to-top" href="#top" aria-label="返回页面顶部">&uarr; 顶部</a>
+</body>
+</html>

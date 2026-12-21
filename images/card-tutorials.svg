@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240" role="img" aria-label="使用教程栏目插图">
+  <rect width="480" height="240" fill="#ecfeff"/>
+  <rect x="44" y="76" width="108" height="88" rx="10" fill="#ffffff" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="186" y="76" width="108" height="88" rx="10" fill="#ffffff" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="328" y="76" width="108" height="88" rx="10" fill="#ffffff" stroke="#67e8f9" stroke-width="2"/>
+  <path d="M152 120h34M294 120h34" stroke="#0891b2" stroke-width="3" stroke-linecap="round"/>
+  <text x="98" y="124" text-anchor="middle" fill="#155e75" font-family="system-ui, sans-serif" font-size="14" font-weight="700">1. 安装客户端</text>
+  <text x="240" y="124" text-anchor="middle" fill="#155e75" font-family="system-ui, sans-serif" font-size="14" font-weight="700">2. 导入订阅</text>
+  <text x="382" y="124" text-anchor="middle" fill="#155e75" font-family="system-ui, sans-serif" font-size="14" font-weight="700">3. 规则分流</text>
+</svg>

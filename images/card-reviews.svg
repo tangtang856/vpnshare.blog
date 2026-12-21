@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240" role="img" aria-label="机场测评栏目插图">
+  <rect width="480" height="240" fill="#fefce8"/>
+  <rect x="48" y="38" width="384" height="164" rx="12" fill="#ffffff" stroke="#fde047" stroke-width="2"/>
+  <polyline points="78,162 142,126 206,138 270,86 334,102 398,70" fill="none" stroke="#ca8a04" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="270" cy="86" r="6" fill="#ca8a04"/>
+  <circle cx="398" cy="70" r="6" fill="#ca8a04"/>
+  <text x="78" y="72" fill="#713f12" font-family="system-ui, sans-serif" font-size="15" font-weight="700">延迟 · 晚高峰速率 · 解锁与稳定性实测</text>
+</svg>
